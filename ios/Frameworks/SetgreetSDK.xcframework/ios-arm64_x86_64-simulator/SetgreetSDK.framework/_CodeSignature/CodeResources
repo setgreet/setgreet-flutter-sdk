@@ -10,47 +10,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ublfTwZlbTJegDxBRpW87th88y8=
+		BmaODmjhgWEtY3rzav6uhLjTyfE=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		+JPCVgDFes/1PHUcQgw7nbxZp1U=
+		Mqy6uR01RK9P9YkHpkgv07jT7wg=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		IBIZfJnSGAKutBKHR4wzliFB1yQ=
+		0PeeNRLHPAG2jy/C+2YPSnB5C14=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		maw+LSRVTDK50VWQ8ZOF2CJ+TNM=
+		hgqmldP2Jbx9m36E6Qt6VGfy5Uw=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		5rPmNAVhV0uHtoqUyp4cg0ot9Us=
+		Df36O117Xnu+JKfy9s8gJragfpM=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ibU484PxOi1MD6ux/U/DDYJ+abk=
+		R2eOFntfFV0xty/oftaoikHzac8=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		+JPCVgDFes/1PHUcQgw7nbxZp1U=
+		Mqy6uR01RK9P9YkHpkgv07jT7wg=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		UooEk3FnLLOhWgpDoO91b3C97Ts=
+		ItlGEu6yBNXbozgYHkdvi+wKgYE=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		hM278d+UlOaeuZTQz3u+YTKq2Lg=
+		6Q81eg2WSLtm3rilggRHW1GA8FM=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		XPtBn9JKqg6set2mDpIAoMqGRnk=
+		gqcHF4hgQaowCfG3nitmIwyQSw4=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		97nyETbDwKsazGqLuPJnC00+RWA=
+		s9wsWY+UBeajnsh4wYyQzR3qops=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,70 +74,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JId+LYOn4hx7HdMVVZoe6w9XctmgZi85duhU5kcuAH8=
+			fRmrr0hGx3RU/KKj7/ied8PN/cSmxohb6WC+CloFD9I=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/UjUvEfZVdmOvUXeE+fRuWz/HMGXkqXIG6WjatSvPxY=
+			GpJmSrb0tYBDN1J/bBrE0xGgpOYEyYOusRr3xcJNjjM=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z1W4dLGBofFxxmbCIHMkGfngQo21w72UZcISIZJgaL8=
+			Hi0SK74nHP+4Rq7mnyalubppd791pvX7eoKf3MiaH90=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			imuOTxOwrY6H5uZ5ArrF5XePUzjpaX1Bi1Gjlf08rGM=
+			GtxD9ApxK2YAcKaqlBwFukEAPhlMjuf3NQKIwb8xues=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nqQGkX+aB4ouXJOf9ogDi3cSRCftNvVqGK54nuSBZX8=
+			pPTtACBZOwTOulKtVs5oi6V/GL8tq3LkDrHDq94hlt4=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JId+LYOn4hx7HdMVVZoe6w9XctmgZi85duhU5kcuAH8=
+			fRmrr0hGx3RU/KKj7/ied8PN/cSmxohb6WC+CloFD9I=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			E/je8ofiAcPvRCVAQ1IOtzVJPSREY42P930FY4bDmNc=
+			g46cpU/pHP05EmyPpZaPE7EkADwWKVlSqvzw+7+pZMQ=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vu6OmRXfMTSJhaCOGaZBnAsD0g5Mxz7Nmfa+MKq0DgQ=
+			mEE1Zob8ukNYBN0VZGdaA5ngl15QJT+vMtUQ6+qPsT0=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LBFf6WXKURYWmw6NzKKU4tvF2R/ZUzCQb2hz1X9t+Cc=
+			E+KqAqriwk1ZirmbVQZPFWs9GwCn8TDz2KQyiiXFFpM=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uc8F2DEnhzBhW0Rz2MIdUDR0gXiyV4GgQGTlj8Wa/0w=
+			yjyW97QUmjl4voucDZ4azVRj6wqItzPKYzDTf3pM8E0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

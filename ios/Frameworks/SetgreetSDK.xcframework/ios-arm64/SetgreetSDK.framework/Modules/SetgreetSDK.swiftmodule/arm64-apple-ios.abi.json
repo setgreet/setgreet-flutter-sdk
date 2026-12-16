@@ -20989,6 +20989,153 @@
           },
           {
             "kind": "Var",
+            "name": "onOpenLink",
+            "printedName": "onOpenLink",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvp",
+            "mangledName": "$s11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvp",
+            "moduleName": "SetgreetSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvg",
+                "mangledName": "$s11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvg",
+                "moduleName": "SetgreetSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvs",
+                "mangledName": "$s11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvs",
+                "moduleName": "SetgreetSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvM",
+                "mangledName": "$s11SetgreetSDK16ComponentContextV10onOpenLinkySScSgvM",
+                "moduleName": "SetgreetSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "onDeeplink",
             "printedName": "onDeeplink",
             "children": [
@@ -23597,7 +23744,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(userData:eventData:viewModel:screenId:screenIndex:screenCount:safeAreaInsets:parentAppliesSafeAreaPadding:useTransparentComponentDefaults:screenSize:isInsideScrollView:isInsideAutoWidthContainer:isFlexChildInRow:hasDefiniteHeight:hasDynamicProgress:dynamicCurrentStep:dynamicTotalSteps:onNext:onPrevious:onSkip:onDismiss:onRemindLater:onUrl:onDeeplink:onRequestNotificationPermission:onRequestLocationPermission:onRequestCameraPermission:onRequestTrackingPermission:onRequestMicrophonePermission:onRequestPhotoLibraryPermission:onRequestReview:onShare:onOpenSettings:onTrackEvent:onCustom:onInputValueChanged:onPurchase:onRestorePurchases:)",
+            "printedName": "init(userData:eventData:viewModel:screenId:screenIndex:screenCount:safeAreaInsets:parentAppliesSafeAreaPadding:useTransparentComponentDefaults:screenSize:isInsideScrollView:isInsideAutoWidthContainer:isFlexChildInRow:hasDefiniteHeight:hasDynamicProgress:dynamicCurrentStep:dynamicTotalSteps:onNext:onPrevious:onSkip:onDismiss:onRemindLater:onUrl:onOpenLink:onDeeplink:onRequestNotificationPermission:onRequestLocationPermission:onRequestCameraPermission:onRequestTrackingPermission:onRequestMicrophonePermission:onRequestPhotoLibraryPermission:onRequestReview:onShare:onOpenSettings:onTrackEvent:onCustom:onInputValueChanged:onPurchase:onRestorePurchases:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -23897,6 +24044,33 @@
                         "kind": "TypeNominal",
                         "name": "Void",
                         "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ]
                   }
@@ -24475,8 +24649,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:11SetgreetSDK16ComponentContextV8userData05eventF09viewModel8screenId0J5Index0J5Count14safeAreaInsets017parentAppliesSafeO7Padding014useTransparentC8Defaults0J4Size18isInsideScrollView0yZ18AutoWidthContainer0Y14FlexChildInRow17hasDefiniteHeight18hasDynamicProgress18dynamicCurrentStep17dynamicTotalSteps6onNext10onPrevious6onSkip9onDismiss13onRemindLater5onUrl10onDeeplink31onRequestNotificationPermission27onRequestLocationPermission25onRequestCameraPermission27onRequestTrackingPermission29onRequestMicrophonePermission31onRequestPhotoLibraryPermission15onRequestReview7onShare14onOpenSettings12onTrackEvent8onCustom19onInputValueChanged10onPurchase18onRestorePurchasesACSDySSypG_A14_AA0a4ViewI0CSgSSS2i7SwiftUI04EdgeP0VS2bSo6CGSizeVS5bSiSgA23_yycSgA24_A24_A24_A24_ySScSgA25_yyyccSgA26_A26_A26_A26_A26_A24_A25_A24_ySS_A14_SgtcSgyA27_cSgySS_SSyptcSgyAA0C8InstanceVcSgA33_tcfc",
-            "mangledName": "$s11SetgreetSDK16ComponentContextV8userData05eventF09viewModel8screenId0J5Index0J5Count14safeAreaInsets017parentAppliesSafeO7Padding014useTransparentC8Defaults0J4Size18isInsideScrollView0yZ18AutoWidthContainer0Y14FlexChildInRow17hasDefiniteHeight18hasDynamicProgress18dynamicCurrentStep17dynamicTotalSteps6onNext10onPrevious6onSkip9onDismiss13onRemindLater5onUrl10onDeeplink31onRequestNotificationPermission27onRequestLocationPermission25onRequestCameraPermission27onRequestTrackingPermission29onRequestMicrophonePermission31onRequestPhotoLibraryPermission15onRequestReview7onShare14onOpenSettings12onTrackEvent8onCustom19onInputValueChanged10onPurchase18onRestorePurchasesACSDySSypG_A14_AA0a4ViewI0CSgSSS2i7SwiftUI04EdgeP0VS2bSo6CGSizeVS5bSiSgA23_yycSgA24_A24_A24_A24_ySScSgA25_yyyccSgA26_A26_A26_A26_A26_A24_A25_A24_ySS_A14_SgtcSgyA27_cSgySS_SSyptcSgyAA0C8InstanceVcSgA33_tcfc",
+            "usr": "s:11SetgreetSDK16ComponentContextV8userData05eventF09viewModel8screenId0J5Index0J5Count14safeAreaInsets017parentAppliesSafeO7Padding014useTransparentC8Defaults0J4Size18isInsideScrollView0yZ18AutoWidthContainer0Y14FlexChildInRow17hasDefiniteHeight18hasDynamicProgress18dynamicCurrentStep17dynamicTotalSteps6onNext10onPrevious6onSkip9onDismiss13onRemindLater5onUrl10onOpenLink10onDeeplink31onRequestNotificationPermission27onRequestLocationPermission25onRequestCameraPermission27onRequestTrackingPermission29onRequestMicrophonePermission31onRequestPhotoLibraryPermission15onRequestReview7onShare14onOpenSettings12onTrackEvent8onCustom19onInputValueChanged10onPurchase18onRestorePurchasesACSDySSypG_A15_AA0a4ViewI0CSgSSS2i7SwiftUI04EdgeP0VS2bSo6CGSizeVS5bSiSgA24_yycSgA25_A25_A25_A25_ySScSgA26_A26_yyyccSgA27_A27_A27_A27_A27_A25_A26_A25_ySS_A15_SgtcSgyA28_cSgySS_SSyptcSgyAA0C8InstanceVcSgA34_tcfc",
+            "mangledName": "$s11SetgreetSDK16ComponentContextV8userData05eventF09viewModel8screenId0J5Index0J5Count14safeAreaInsets017parentAppliesSafeO7Padding014useTransparentC8Defaults0J4Size18isInsideScrollView0yZ18AutoWidthContainer0Y14FlexChildInRow17hasDefiniteHeight18hasDynamicProgress18dynamicCurrentStep17dynamicTotalSteps6onNext10onPrevious6onSkip9onDismiss13onRemindLater5onUrl10onOpenLink10onDeeplink31onRequestNotificationPermission27onRequestLocationPermission25onRequestCameraPermission27onRequestTrackingPermission29onRequestMicrophonePermission31onRequestPhotoLibraryPermission15onRequestReview7onShare14onOpenSettings12onTrackEvent8onCustom19onInputValueChanged10onPurchase18onRestorePurchasesACSDySSypG_A15_AA0a4ViewI0CSgSSS2i7SwiftUI04EdgeP0VS2bSo6CGSizeVS5bSiSgA24_yycSgA25_A25_A25_A25_ySScSgA26_A26_yyyccSgA27_A27_A27_A27_A27_A25_A26_A25_ySS_A15_SgtcSgyA28_cSgySS_SSyptcSgyAA0C8InstanceVcSgA34_tcfc",
             "moduleName": "SetgreetSDK",
             "declAttributes": [
               "AccessControl"
@@ -25470,13 +25644,20 @@
       },
       {
         "kind": "Import",
-        "name": "SwiftUI",
-        "printedName": "SwiftUI",
+        "name": "Combine",
+        "printedName": "Combine",
         "declKind": "Import",
         "moduleName": "SetgreetSDK",
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK"
       },
       {
         "kind": "TypeDecl",
@@ -26345,6 +26526,173 @@
             "mangledName": "$s11SetgreetSDK0A17ComponentProtocolP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "GaugeComponent",
+        "printedName": "GaugeComponent",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "componentType",
+            "printedName": "componentType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11SetgreetSDK14GaugeComponentV13componentTypeSSvpZ",
+            "mangledName": "$s11SetgreetSDK14GaugeComponentV13componentTypeSSvpZ",
+            "moduleName": "SetgreetSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11SetgreetSDK14GaugeComponentV13componentTypeSSvgZ",
+                "mangledName": "$s11SetgreetSDK14GaugeComponentV13componentTypeSSvgZ",
+                "moduleName": "SetgreetSDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "render",
+            "printedName": "render(instance:context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AnyView",
+                "printedName": "SwiftUI.AnyView",
+                "usr": "s:7SwiftUI7AnyViewV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ComponentInstance",
+                "printedName": "SetgreetSDK.ComponentInstance",
+                "usr": "s:11SetgreetSDK17ComponentInstanceV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ComponentContext",
+                "printedName": "SetgreetSDK.ComponentContext",
+                "usr": "s:11SetgreetSDK16ComponentContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11SetgreetSDK14GaugeComponentV6render8instance7context7SwiftUI7AnyViewVAA0D8InstanceV_AA0D7ContextVtFZ",
+            "mangledName": "$s11SetgreetSDK14GaugeComponentV6render8instance7context7SwiftUI7AnyViewVAA0D8InstanceV_AA0D7ContextVtFZ",
+            "moduleName": "SetgreetSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:11SetgreetSDK14GaugeComponentV",
+        "mangledName": "$s11SetgreetSDK14GaugeComponentV",
+        "moduleName": "SetgreetSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SetgreetComponentProtocol",
+            "printedName": "SetgreetComponentProtocol",
+            "usr": "s:11SetgreetSDK0A17ComponentProtocolP",
+            "mangledName": "$s11SetgreetSDK0A17ComponentProtocolP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK"
       },
       {
         "kind": "Import",
@@ -37209,6 +37557,120 @@
             "moduleName": "SetgreetSDK"
           },
           {
+            "kind": "Var",
+            "name": "unitToggled",
+            "printedName": "unitToggled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SetgreetSDK.ComponentEventType.Type) -> SetgreetSDK.ComponentEventType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ComponentEventType",
+                    "printedName": "SetgreetSDK.ComponentEventType",
+                    "usr": "s:11SetgreetSDK18ComponentEventTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SetgreetSDK.ComponentEventType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ComponentEventType",
+                        "printedName": "SetgreetSDK.ComponentEventType",
+                        "usr": "s:11SetgreetSDK18ComponentEventTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11SetgreetSDK18ComponentEventTypeO11unitToggledyA2CmF",
+            "mangledName": "$s11SetgreetSDK18ComponentEventTypeO11unitToggledyA2CmF",
+            "moduleName": "SetgreetSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "checkpointShown",
+            "printedName": "checkpointShown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SetgreetSDK.ComponentEventType.Type) -> SetgreetSDK.ComponentEventType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ComponentEventType",
+                    "printedName": "SetgreetSDK.ComponentEventType",
+                    "usr": "s:11SetgreetSDK18ComponentEventTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SetgreetSDK.ComponentEventType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ComponentEventType",
+                        "printedName": "SetgreetSDK.ComponentEventType",
+                        "usr": "s:11SetgreetSDK18ComponentEventTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11SetgreetSDK18ComponentEventTypeO15checkpointShownyA2CmF",
+            "mangledName": "$s11SetgreetSDK18ComponentEventTypeO15checkpointShownyA2CmF",
+            "moduleName": "SetgreetSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "checkpointAnswered",
+            "printedName": "checkpointAnswered",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SetgreetSDK.ComponentEventType.Type) -> SetgreetSDK.ComponentEventType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ComponentEventType",
+                    "printedName": "SetgreetSDK.ComponentEventType",
+                    "usr": "s:11SetgreetSDK18ComponentEventTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SetgreetSDK.ComponentEventType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ComponentEventType",
+                        "printedName": "SetgreetSDK.ComponentEventType",
+                        "usr": "s:11SetgreetSDK18ComponentEventTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11SetgreetSDK18ComponentEventTypeO18checkpointAnsweredyA2CmF",
+            "mangledName": "$s11SetgreetSDK18ComponentEventTypeO18checkpointAnsweredyA2CmF",
+            "moduleName": "SetgreetSDK"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(rawValue:)",
@@ -40635,6 +41097,16 @@
         "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "SetgreetSDK",
         "declAttributes": [
@@ -45570,6 +46042,176 @@
             ]
           },
           {
+            "kind": "TypeDecl",
+            "name": "Arg",
+            "printedName": "Arg",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "reference",
+                "printedName": "reference",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(SetgreetSDK.ComputedValueDefinition.Arg.Type) -> (Swift.String) -> SetgreetSDK.ComputedValueDefinition.Arg",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> SetgreetSDK.ComputedValueDefinition.Arg",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Arg",
+                            "printedName": "SetgreetSDK.ComputedValueDefinition.Arg",
+                            "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "SetgreetSDK.ComputedValueDefinition.Arg.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Arg",
+                            "printedName": "SetgreetSDK.ComputedValueDefinition.Arg",
+                            "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO9referenceyAESScAEmF",
+                "mangledName": "$s11SetgreetSDK23ComputedValueDefinitionV3ArgO9referenceyAESScAEmF",
+                "moduleName": "SetgreetSDK"
+              },
+              {
+                "kind": "Var",
+                "name": "number",
+                "printedName": "number",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(SetgreetSDK.ComputedValueDefinition.Arg.Type) -> (Swift.Double) -> SetgreetSDK.ComputedValueDefinition.Arg",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.Double) -> SetgreetSDK.ComputedValueDefinition.Arg",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Arg",
+                            "printedName": "SetgreetSDK.ComputedValueDefinition.Arg",
+                            "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Double",
+                            "printedName": "Swift.Double",
+                            "usr": "s:Sd"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "SetgreetSDK.ComputedValueDefinition.Arg.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Arg",
+                            "printedName": "SetgreetSDK.ComputedValueDefinition.Arg",
+                            "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO6numberyAESdcAEmF",
+                "mangledName": "$s11SetgreetSDK23ComputedValueDefinitionV3ArgO6numberyAESdcAEmF",
+                "moduleName": "SetgreetSDK"
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Arg",
+                    "printedName": "SetgreetSDK.ComputedValueDefinition.Arg",
+                    "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Arg",
+                    "printedName": "SetgreetSDK.ComputedValueDefinition.Arg",
+                    "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO2eeoiySbAE_AEtFZ",
+                "mangledName": "$s11SetgreetSDK23ComputedValueDefinitionV3ArgO2eeoiySbAE_AEtFZ",
+                "moduleName": "SetgreetSDK",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:11SetgreetSDK23ComputedValueDefinitionV3ArgO",
+            "mangledName": "$s11SetgreetSDK23ComputedValueDefinitionV3ArgO",
+            "moduleName": "SetgreetSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              }
+            ]
+          },
+          {
             "kind": "Var",
             "name": "name",
             "printedName": "name",
@@ -47378,7 +48020,7 @@
           {
             "kind": "Function",
             "name": "recordInteraction",
-            "printedName": "recordInteraction(screenId:componentId:componentType:inputName:value:isSecret:)",
+            "printedName": "recordInteraction(screenId:componentId:componentType:inputName:value:isSecret:recordKey:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -47428,11 +48070,26 @@
                 "name": "Bool",
                 "printedName": "Swift.Bool",
                 "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:11SetgreetSDK26ScreenInteractionCollectorC06recordD08screenId09componentH00I4Type9inputName5value8isSecretySSSg_S3SypSbtF",
-            "mangledName": "$s11SetgreetSDK26ScreenInteractionCollectorC06recordD08screenId09componentH00I4Type9inputName5value8isSecretySSSg_S3SypSbtF",
+            "usr": "s:11SetgreetSDK26ScreenInteractionCollectorC06recordD08screenId09componentH00I4Type9inputName5value8isSecret0F3KeyySSSg_S3SypSbALtF",
+            "mangledName": "$s11SetgreetSDK26ScreenInteractionCollectorC06recordD08screenId09componentH00I4Type9inputName5value8isSecret0F3KeyySSSg_S3SypSbALtF",
             "moduleName": "SetgreetSDK",
             "declAttributes": [
               "Final",
@@ -47588,6 +48245,96 @@
             "declKind": "Func",
             "usr": "s:11SetgreetSDK26ScreenInteractionCollectorC18processBranchNodes6flowId06screenJ006branchH007endUserJ00L14AnswerProviderySS_SSSayAA8FlowNodeVGSSSgAMSScSgtF",
             "mangledName": "$s11SetgreetSDK26ScreenInteractionCollectorC18processBranchNodes6flowId06screenJ006branchH007endUserJ00L14AnswerProviderySS_SSSayAA8FlowNodeVGSSSgAMSScSgtF",
+            "moduleName": "SetgreetSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "processComponentSaves",
+            "printedName": "processComponentSaves(flowId:components:answers:branchNodes:endUserId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[SetgreetSDK.ComponentInstance]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ComponentInstance",
+                    "printedName": "SetgreetSDK.ComponentInstance",
+                    "usr": "s:11SetgreetSDK17ComponentInstanceV"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[SetgreetSDK.FlowNode]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlowNode",
+                    "printedName": "SetgreetSDK.FlowNode",
+                    "usr": "s:11SetgreetSDK8FlowNodeV"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11SetgreetSDK26ScreenInteractionCollectorC21processComponentSaves6flowId10components7answers11branchNodes07endUserJ0ySS_SayAA0G8InstanceVGSDyS2SGSayAA8FlowNodeVGSSSgtF",
+            "mangledName": "$s11SetgreetSDK26ScreenInteractionCollectorC21processComponentSaves6flowId10components7answers11branchNodes07endUserJ0ySS_SayAA0G8InstanceVGSDyS2SGSayAA8FlowNodeVGSSSgtF",
             "moduleName": "SetgreetSDK",
             "declAttributes": [
               "Final",
@@ -53926,6 +54673,16 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SetgreetSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "SetgreetSDK",
         "declAttributes": [
@@ -60963,196 +61720,238 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 3765,
+      "offset": 3977,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 3845,
+      "offset": 4057,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 3872,
+      "offset": 4084,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Array",
-      "offset": 4058,
+      "offset": 4270,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Array",
-      "offset": 4105,
+      "offset": 4317,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Array",
-      "offset": 6243,
+      "offset": 4363,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
+      "kind": "Array",
+      "offset": 6501,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
+      "kind": "Array",
+      "offset": 6793,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 7196,
+      "offset": 7746,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 7495,
+      "offset": 8045,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 7950,
+      "offset": 8500,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 8944,
+      "offset": 9494,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 9104,
+      "offset": 9654,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 9281,
+      "offset": 9831,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 9798,
+      "offset": 10348,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Array",
-      "offset": 10058,
+      "offset": 10608,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Array",
-      "offset": 10299,
+      "offset": 10849,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 10473,
+      "offset": 11023,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 10787,
+      "offset": 11337,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 13373,
+      "offset": 13923,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 22274,
+      "offset": 23155,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 36795,
+      "offset": 38909,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Array",
-      "offset": 40177,
+      "offset": 42881,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 40242,
+      "offset": 42946,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 40539,
+      "offset": 43243,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Dictionary",
-      "offset": 41675,
+      "offset": 44435,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 51206,
+      "offset": 53966,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
+      "kind": "Array",
+      "offset": 59568,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 60638,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 60700,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 60848,
+      "length": 9,
+      "value": "1000000"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 58989,
+      "offset": 68261,
       "length": 67,
       "value": "\"SetgreetViewModel: no view controller to open a preview link from\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 59169,
+      "offset": 68441,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/SetgreetViewModel.swift",
       "kind": "Array",
-      "offset": 66674,
+      "offset": 75946,
       "length": 38,
       "value": "[\"purchased\", \"restored\", \"hasAccess\"]"
     },
@@ -61228,8 +62027,29 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/RequiredInputGate.swift",
+      "kind": "BooleanLiteral",
+      "offset": 29816,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/RequiredInputGate.swift",
+      "kind": "StringLiteral",
+      "offset": 32085,
+      "length": 20,
+      "value": "\"input.invalidEmail\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/RequiredInputGate.swift",
+      "kind": "StringLiteral",
+      "offset": 32640,
+      "length": 35,
+      "value": "\"^[^\\s@]+@[^\\s@.]+(\\.[^\\s@.]+)+$\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Templates\/RequiredInputGate.swift",
       "kind": "Array",
-      "offset": 32669,
+      "offset": 35705,
       "length": 57,
       "value": "[\"chip\", \"quiz\", \"segmentedControl\", \"stepper\", \"switch\"]"
     },
@@ -61348,7 +62168,7 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/SetgreetView.swift",
       "kind": "StringLiteral",
-      "offset": 3538,
+      "offset": 4099,
       "length": 14,
       "value": "\"preview-flow\""
     },
@@ -61410,22 +62230,29 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/SetgreetStrings.swift",
-      "kind": "Dictionary",
-      "offset": 874,
-      "length": 3296,
-      "value": "[(\"quiz.searchPlaceholder\", \"Search…\"), (\"quiz.noResults\", \"No matches\"), (\"input.required\", \"Answer this to continue\"), (\"input.requiredAnnouncement\", \"Answer the required question to continue\"), (\"dropdown.placeholder\", \"Select an option\"), (\"multiSelect.placeholder\", \"Select options...\"), (\"datePicker.placeholder\", \"Select date...\"), (\"datePicker.ok\", \"OK\"), (\"datePicker.cancel\", \"Cancel\"), (\"datePicker.typeDate\", \"Type a date\"), (\"datePicker.useCalendar\", \"Use calendar\"), (\"datePicker.invalidDate\", \"Enter a valid date\"), (\"datePicker.dateOutOfRange\", \"Choose a date in the allowed range\"), (\"rating.empty\", \"No rating\"), (\"nps.lowLabel\", \"Not at all likely\"), (\"nps.highLabel\", \"Extremely likely\"), (\"nps.detractorFeedback\", \"We're sorry to hear that. How can we improve?\"), (\"nps.passiveFeedback\", \"Thanks! What would make it a 10?\"), (\"nps.promoterFeedback\", \"Awesome! We're glad you love it!\"), (\"countdown.days\", \"Days\"), (\"countdown.hours\", \"Hours\"), (\"countdown.minutes\", \"Min\"), (\"countdown.seconds\", \"Sec\"), (\"thumbs.up\", \"Yes\"), (\"thumbs.down\", \"No\"), (\"emoji.veryBad\", \"Very Bad\"), (\"emoji.bad\", \"Bad\"), (\"emoji.okay\", \"Okay\"), (\"emoji.good\", \"Good\"), (\"emoji.great\", \"Great\"), (\"userAvatars.label\", \"users\"), (\"purchaseCount.label\", \"people purchased this today\"), (\"testimonial.anonymous\", \"Anonymous\"), (\"modal.close\", \"Close\"), (\"modal.linkText\", \"Click here\"), (\"modal.missingContent\", \"Modal content would appear here.\"), (\"preview.label\", \"Preview\"), (\"preview.labelBy\", \"Preview · by {name}\"), (\"purchase.error\", \"Something went wrong. Please try again.\"), (\"purchase.restoreNothing\", \"No purchases to restore.\"), (\"purchase.pending\", \"Your purchase is awaiting approval.\"), (\"purchase.trial\", \"Free trial\"), (\"purchase.trialDuration\", \"{duration} free trial\"), (\"purchase.lifetime\", \"lifetime\"), (\"purchase.unit.day\", \"day\"), (\"purchase.unit.week\", \"week\"), (\"purchase.unit.month\", \"month\"), (\"purchase.unit.year\", \"year\"), (\"purchase.pricePerPeriod\", \"{price} \/ {period}\"), (\"a11y.dismiss\", \"Dismiss\"), (\"a11y.loading\", \"Loading\"), (\"a11y.loadingPlans\", \"Loading plans\"), (\"a11y.clearSearch\", \"Clear search\"), (\"a11y.clear\", \"Clear\"), (\"a11y.showPassword\", \"Show password\"), (\"a11y.hidePassword\", \"Hide password\"), (\"a11y.expand\", \"Expand\"), (\"a11y.collapse\", \"Collapse\"), (\"a11y.selected\", \"Selected\"), (\"a11y.checked\", \"Checked\"), (\"a11y.rating\", \"Rating {count}\"), (\"a11y.previous\", \"Previous\"), (\"a11y.next\", \"Next\"), (\"a11y.open\", \"Open\"), (\"a11y.selectDate\", \"Select date\"), (\"a11y.selectTime\", \"Select time\"), (\"a11y.selectDateTime\", \"Select date and time\"), (\"a11y.carouselImage\", \"Carousel image\"), (\"a11y.userAvatar\", \"User avatar\"), (\"a11y.authorAvatar\", \"Author avatar\"), (\"a11y.thumbsUp\", \"Thumbs Up\"), (\"a11y.thumbsDown\", \"Thumbs Down\"), (\"a11y.increase\", \"Increase\"), (\"a11y.decrease\", \"Decrease\")]"
+      "kind": "StringLiteral",
+      "offset": 4338,
+      "length": 33,
+      "value": "\"{title}, step {step} of {total}\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/SetgreetStrings.swift",
+      "kind": "StringLiteral",
+      "offset": 4484,
+      "length": 25,
+      "value": "\"progress_chapters_value\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/SetgreetStrings.swift",
       "kind": "Dictionary",
-      "offset": 7798,
+      "offset": 8137,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/SetgreetStrings.swift",
       "kind": "Dictionary",
-      "offset": 8052,
+      "offset": 8391,
       "length": 3,
       "value": "[]"
     },
@@ -61628,49 +62455,63 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
       "kind": "StringLiteral",
-      "offset": 9801,
+      "offset": 10596,
       "length": 20,
       "value": "\"X-Sdk-Capabilities\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
-      "kind": "StringLiteral",
-      "offset": 9921,
-      "length": 43,
-      "value": "\"purchase,userHash,timePicker,searchSelect\""
+      "kind": "Array",
+      "offset": 10877,
+      "length": 93,
+      "value": "[\"unitInput\", \"gauge\", \"chapterProgress\", \"loaderQuestions\", \"computedMeasures\", \"textLinks\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
+      "kind": "Array",
+      "offset": 11071,
+      "length": 54,
+      "value": "[\"purchase\", \"userHash\", \"timePicker\", \"searchSelect\"]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
       "kind": "StringLiteral",
-      "offset": 11074,
+      "offset": 11154,
+      "length": 3,
+      "value": "\",\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
+      "kind": "StringLiteral",
+      "offset": 12268,
       "length": 22,
       "value": "\"X-Setgreet-User-Hash\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
       "kind": "StringLiteral",
-      "offset": 11139,
+      "offset": 12333,
       "length": 21,
       "value": "\"X-Setgreet-Identity\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
       "kind": "BooleanLiteral",
-      "offset": 11717,
+      "offset": 12911,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
       "kind": "StringLiteral",
-      "offset": 15860,
+      "offset": 17054,
       "length": 19,
       "value": "\"X-Setgreet-Locale\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/SetgreetNetwork\/Endpoint.swift",
       "kind": "StringLiteral",
-      "offset": 15914,
+      "offset": 17108,
       "length": 26,
       "value": "\"X-Setgreet-Device-Locale\""
     },
@@ -62407,7 +63248,7 @@
       "kind": "StringLiteral",
       "offset": 120,
       "length": 8,
-      "value": "\"1.14.1\""
+      "value": "\"1.15.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/DynamicScreenView.swift",
@@ -62475,35 +63316,35 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/DynamicScreenView.swift",
       "kind": "BooleanLiteral",
-      "offset": 21130,
+      "offset": 21194,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/DynamicScreenView.swift",
       "kind": "StringLiteral",
-      "offset": 38534,
+      "offset": 38598,
       "length": 9,
       "value": "\"granted\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/DynamicScreenView.swift",
       "kind": "Array",
-      "offset": 42073,
+      "offset": 42137,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/DynamicScreenView.swift",
       "kind": "BooleanLiteral",
-      "offset": 46035,
+      "offset": 46099,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/DynamicScreenView.swift",
       "kind": "StringLiteral",
-      "offset": 46066,
+      "offset": 46130,
       "length": 2,
       "value": "\"\""
     },
@@ -62517,7 +63358,7 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ButtonComponent.swift",
       "kind": "FloatLiteral",
-      "offset": 19392,
+      "offset": 20086,
       "length": 4,
       "value": "0.97"
     },
@@ -62538,35 +63379,42 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ProgressIndicatorComponent.swift",
       "kind": "FloatLiteral",
-      "offset": 13126,
+      "offset": 15640,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ProgressIndicatorComponent.swift",
       "kind": "IntegerLiteral",
-      "offset": 15366,
+      "offset": 17880,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ProgressIndicatorComponent.swift",
       "kind": "Array",
-      "offset": 17568,
-      "length": 47,
-      "value": "[\"dash\", \"dashed\", \"dot\", \"segmented\", \"steps\"]"
+      "offset": 20241,
+      "length": 59,
+      "value": "[\"dash\", \"dashed\", \"dot\", \"segmented\", \"steps\", \"chapters\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ProgressIndicatorComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 20522,
+      "length": 6,
+      "value": "\"line\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ProgressIndicatorComponent.swift",
       "kind": "IntegerLiteral",
-      "offset": 19399,
+      "offset": 23251,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ProgressIndicatorComponent.swift",
       "kind": "FloatLiteral",
-      "offset": 21012,
+      "offset": 24864,
       "length": 3,
       "value": "0.3"
     },
@@ -62944,114 +63792,121 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "Dictionary",
-      "offset": 30337,
+      "offset": 30453,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "Dictionary",
-      "offset": 30377,
+      "offset": 30493,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "StringLiteral",
-      "offset": 30454,
+      "offset": 30570,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "IntegerLiteral",
-      "offset": 30485,
+      "offset": 30601,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "IntegerLiteral",
-      "offset": 30515,
+      "offset": 30631,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "BooleanLiteral",
-      "offset": 30609,
+      "offset": 30725,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "BooleanLiteral",
-      "offset": 30663,
+      "offset": 30779,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "BooleanLiteral",
-      "offset": 30741,
+      "offset": 30857,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "BooleanLiteral",
-      "offset": 30791,
+      "offset": 30907,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "BooleanLiteral",
-      "offset": 30831,
+      "offset": 30947,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "BooleanLiteral",
-      "offset": 30872,
+      "offset": 30988,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "BooleanLiteral",
-      "offset": 30914,
+      "offset": 31030,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "StringLiteral",
-      "offset": 40221,
+      "offset": 40457,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ComponentRegistry.swift",
       "kind": "Dictionary",
-      "offset": 46717,
+      "offset": 46953,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/TextInputComponent.swift",
       "kind": "StringLiteral",
-      "offset": 3680,
+      "offset": 3695,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/TextInputComponent.swift",
       "kind": "BooleanLiteral",
-      "offset": 3724,
+      "offset": 3739,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/TextInputComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 4076,
+      "length": 2,
+      "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/DropdownComponent.swift",
@@ -63211,6 +64066,251 @@
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/ChipComponent.swift",
       "kind": "BooleanLiteral",
       "offset": 10433,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/MeasureUnits.swift",
+      "kind": "StringLiteral",
+      "offset": 1569,
+      "length": 9,
+      "value": "\"#3B82F6\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/MeasureUnits.swift",
+      "kind": "FloatLiteral",
+      "offset": 3934,
+      "length": 4,
+      "value": "2.54"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/MeasureUnits.swift",
+      "kind": "FloatLiteral",
+      "offset": 3967,
+      "length": 10,
+      "value": "0.45359237"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/MeasureUnits.swift",
+      "kind": "FloatLiteral",
+      "offset": 5660,
+      "length": 4,
+      "value": "1e-9"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/UnitControls.swift",
+      "kind": "StringLiteral",
+      "offset": 493,
+      "length": 9,
+      "value": "\"#F4F5F7\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/UnitControls.swift",
+      "kind": "StringLiteral",
+      "offset": 555,
+      "length": 9,
+      "value": "\"#6B7280\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "FloatLiteral",
+      "offset": 1006,
+      "length": 4,
+      "value": "18.5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1019,
+      "length": 13,
+      "value": "\"Underweight\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1041,
+      "length": 9,
+      "value": "\"#3B82F6\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1077,
+      "length": 2,
+      "value": "25"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1088,
+      "length": 8,
+      "value": "\"Normal\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1105,
+      "length": 9,
+      "value": "\"#22C55E\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1141,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1152,
+      "length": 12,
+      "value": "\"Overweight\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1173,
+      "length": 9,
+      "value": "\"#F59E0B\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1221,
+      "length": 9,
+      "value": "\"Obesity\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 1239,
+      "length": 9,
+      "value": "\"#EF4444\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 5730,
+      "length": 9,
+      "value": "\"#E5E7EB\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6313,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6578,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6613,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8450,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8493,
+      "length": 2,
+      "value": "29"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/GaugeComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8535,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1073,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3317,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7429,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8257,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "StringLiteral",
+      "offset": 9713,
+      "length": 9,
+      "value": "\"#3B82F6\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "StringLiteral",
+      "offset": 9734,
+      "length": 9,
+      "value": "\"#FFFFFF\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "StringLiteral",
+      "offset": 9754,
+      "length": 9,
+      "value": "\"#FFFFFF\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "StringLiteral",
+      "offset": 9776,
+      "length": 9,
+      "value": "\"#16181B\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "FloatLiteral",
+      "offset": 10922,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10928,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/LoaderCheckpoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11470,
       "length": 5,
       "value": "false"
     },
@@ -63853,50 +64953,71 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 1667,
+      "length": 14,
+      "value": "\"unit_toggled\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 1709,
+      "length": 18,
+      "value": "\"checkpoint_shown\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 1758,
+      "length": 21,
+      "value": "\"checkpoint_answered\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 6449,
+      "offset": 6635,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
       "kind": "IntegerLiteral",
-      "offset": 6535,
+      "offset": 6721,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
       "kind": "IntegerLiteral",
-      "offset": 6623,
+      "offset": 6809,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
       "kind": "Array",
-      "offset": 6710,
+      "offset": 6896,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 6758,
+      "offset": 6944,
       "length": 24,
       "value": "\"com.setgreet.analytics\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
       "kind": "BooleanLiteral",
-      "offset": 9935,
+      "offset": 10121,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ComponentAnalytics.swift",
       "kind": "IntegerLiteral",
-      "offset": 10644,
+      "offset": 10830,
       "length": 1,
       "value": "5"
     },
@@ -64463,42 +65584,84 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
       "kind": "Array",
-      "offset": 2791,
+      "offset": 3303,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
       "kind": "Array",
-      "offset": 2815,
+      "offset": 3327,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
       "kind": "Dictionary",
-      "offset": 5556,
+      "offset": 3389,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
+      "kind": "Dictionary",
+      "offset": 6578,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
       "kind": "StringLiteral",
-      "offset": 14674,
+      "offset": 6608,
+      "length": 4,
+      "value": "\"en\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
+      "kind": "Dictionary",
+      "offset": 8748,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
+      "kind": "StringLiteral",
+      "offset": 8778,
+      "length": 4,
+      "value": "\"en\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
+      "kind": "Array",
+      "offset": 14377,
+      "length": 84,
+      "value": "[\"Jan\", \"Feb\", \"Mar\", \"Apr\", \"May\", \"Jun\", \"Jul\", \"Aug\", \"Sep\", \"Oct\", \"Nov\", \"Dec\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
+      "kind": "Array",
+      "offset": 14498,
+      "length": 159,
+      "value": "[\"January\", \"February\", \"March\", \"April\", \"May\", \"June\", \"July\", \"August\", \"September\", \"October\", \"November\", \"December\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
+      "kind": "StringLiteral",
+      "offset": 21060,
       "length": 5,
       "value": "\"UTC\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
       "kind": "IntegerLiteral",
-      "offset": 14709,
+      "offset": 21095,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Core\/DataResolution\/ComputedValues.swift",
       "kind": "Array",
-      "offset": 14913,
+      "offset": 21299,
       "length": 593,
       "value": "[(\"03-21\", \"04-19\", \"aries\", \"Aries\"), (\"04-20\", \"05-20\", \"taurus\", \"Taurus\"), (\"05-21\", \"06-20\", \"gemini\", \"Gemini\"), (\"06-21\", \"07-22\", \"cancer\", \"Cancer\"), (\"07-23\", \"08-22\", \"leo\", \"Leo\"), (\"08-23\", \"09-22\", \"virgo\", \"Virgo\"), (\"09-23\", \"10-22\", \"libra\", \"Libra\"), (\"10-23\", \"11-21\", \"scorpio\", \"Scorpio\"), (\"11-22\", \"12-21\", \"sagittarius\", \"Sagittarius\"), (\"12-22\", \"01-19\", \"capricorn\", \"Capricorn\"), (\"01-20\", \"02-18\", \"aquarius\", \"Aquarius\"), (\"02-19\", \"03-20\", \"pisces\", \"Pisces\")]"
     },
@@ -64624,7 +65787,7 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Analytics\/ScreenInteractionCollector.swift",
       "kind": "Dictionary",
-      "offset": 4075,
+      "offset": 4232,
       "length": 3,
       "value": "[]"
     },
@@ -64876,9 +66039,72 @@
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
       "kind": "IntegerLiteral",
-      "offset": 696,
+      "offset": 825,
       "length": 2,
       "value": "50"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5079,
+      "length": 2,
+      "value": "44"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 13475,
+      "length": 9,
+      "value": "\"#6B7280\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 13513,
+      "length": 9,
+      "value": "\"#9CA3AF\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13563,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13606,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13676,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13783,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13879,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/SliderComponent.swift",
+      "kind": "StringLiteral",
+      "offset": 14453,
+      "length": 3,
+      "value": "\".\""
     },
     {
       "filePath": "\/Users\/runner\/work\/setgreet-ios\/setgreet-ios\/setgreet-ios\/SetgreetSDK\/SetgreetSDK\/Presentation\/Components\/MultiSelectComponent.swift",
