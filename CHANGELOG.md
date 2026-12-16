@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.15.0] - 2026-12-17
+
+### Changed
+
+- Native SDKs updated to Android 1.15.0 and iOS 1.15.0: a unit switch for height and weight inputs, a gauge, progress grouped into chapters, questions inside a loading screen, links inside text, and keyboard Next and Go keys that move through a screen's fields. An optional email field now asks for a valid address before the user can continue.
+
 ## [1.14.2] - 2026-11-17
 
 ### Changed
