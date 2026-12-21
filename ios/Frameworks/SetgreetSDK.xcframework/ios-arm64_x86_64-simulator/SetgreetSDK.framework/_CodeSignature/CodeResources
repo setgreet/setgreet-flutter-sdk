@@ -14,43 +14,43 @@
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Mqy6uR01RK9P9YkHpkgv07jT7wg=
+		tqsNn0hR1IDVSvhstxRUDmYperQ=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		0PeeNRLHPAG2jy/C+2YPSnB5C14=
+		OykCwvVGNvni1hJUzY8pbjAwS1o=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		hgqmldP2Jbx9m36E6Qt6VGfy5Uw=
+		s0vUNxrqC1NkyTdWpkpKXC/QDvs=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Df36O117Xnu+JKfy9s8gJragfpM=
+		WbwyF8ORYWpvlRGDgo5RlKkKMkE=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		R2eOFntfFV0xty/oftaoikHzac8=
+		68/9yl5tDtNe+cy5pyTdWivrIPI=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Mqy6uR01RK9P9YkHpkgv07jT7wg=
+		tqsNn0hR1IDVSvhstxRUDmYperQ=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ItlGEu6yBNXbozgYHkdvi+wKgYE=
+		mQoEZxFF9/FO6UCD40hyokOOSt0=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		6Q81eg2WSLtm3rilggRHW1GA8FM=
+		QNvIcNw8RmyfELL4HMX6w03Sers=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		gqcHF4hgQaowCfG3nitmIwyQSw4=
+		eHTReG2fDtJVmwmY+dVCzcP6UvQ=
 		</data>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		s9wsWY+UBeajnsh4wYyQzR3qops=
+		Yi+s91xSLupP+ABn7/e7RcMAuAQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,70 +74,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fRmrr0hGx3RU/KKj7/ied8PN/cSmxohb6WC+CloFD9I=
+			TRFVZIQKO1Geiq6FkqG0E/EHZcemXBaAU8sDXHet8Wg=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GpJmSrb0tYBDN1J/bBrE0xGgpOYEyYOusRr3xcJNjjM=
+			Dr6oqYvRbCpME82d8yLfZwAN4xKd9SqQguny1FZFxmM=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hi0SK74nHP+4Rq7mnyalubppd791pvX7eoKf3MiaH90=
+			ZIEMuZ3oqWd0mkTMRFgCP5pqeE9cG+QaAn/o/+RmShk=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GtxD9ApxK2YAcKaqlBwFukEAPhlMjuf3NQKIwb8xues=
+			/KQAyt6KKdbDgazcJjEP2s+oZ5CjtmGGEThI4gZCqP4=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pPTtACBZOwTOulKtVs5oi6V/GL8tq3LkDrHDq94hlt4=
+			o7mA1E+4rhuYIWdioJIIYkVZR56y5Ah5jo4X1nmlBZQ=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fRmrr0hGx3RU/KKj7/ied8PN/cSmxohb6WC+CloFD9I=
+			TRFVZIQKO1Geiq6FkqG0E/EHZcemXBaAU8sDXHet8Wg=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g46cpU/pHP05EmyPpZaPE7EkADwWKVlSqvzw+7+pZMQ=
+			562QmATkccUqyo6HdNhWhpHiScaYbYXo5Zv+vlP1Mxo=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mEE1Zob8ukNYBN0VZGdaA5ngl15QJT+vMtUQ6+qPsT0=
+			YnuK3RX/iYlgSbaGwCpEfmCvz53fuK56pJ4S0J7OjvE=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			E+KqAqriwk1ZirmbVQZPFWs9GwCn8TDz2KQyiiXFFpM=
+			B0svTc79nyhK/kTxVGOtPtTZzdshdZk+MhmH/RqDXiw=
 			</data>
 		</dict>
 		<key>Modules/SetgreetSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yjyW97QUmjl4voucDZ4azVRj6wqItzPKYzDTf3pM8E0=
+			Mq2j8MhZ26ON6vTy3llYKKZh8NqCuN52CwJKVpWPBMc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
