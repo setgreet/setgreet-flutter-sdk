@@ -241,6 +241,21 @@ Clears user identification data and resets user session state for logout scenari
 Setgreet.resetUser();
 ```
 
+### Connected Analytics Tools
+
+When you connect PostHog to Setgreet in the dashboard, flow events are matched to the same user there. With `posthog_flutter` in your app there is nothing to add: the Setgreet SDK reads the id itself, only while that integration is turned on.
+
+If the SDK cannot find the id, pass it on every launch:
+
+```dart
+await Setgreet.setIntegrationIdentifier(
+  SetgreetIntegrationIdentifier.posthogDistinctId,
+  distinctId,
+);
+```
+
+Pass `null` to clear it. `resetUser()` clears it too.
+
 ### Anonymous ID
 
 The SDK automatically generates an anonymous ID on initialization, which persists across app launches. When `identifyUser` is called, the anonymous identity is merged with the identified user. A new anonymous ID is generated when `resetUser()` is called.
