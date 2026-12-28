@@ -243,7 +243,7 @@ Setgreet.resetUser();
 
 ### Connected Analytics Tools
 
-When you connect PostHog to Setgreet in the dashboard, flow events are matched to the same user there. With `posthog_flutter` in your app there is nothing to add: the Setgreet SDK reads the id itself, only while that integration is turned on.
+When you connect PostHog or Google Analytics (Firebase) to Setgreet in the dashboard, flow events are matched to the same user there. With `posthog_flutter` or `firebase_analytics` in your app there is nothing to add: the Setgreet SDK reads the tool's id itself, only while that integration is turned on. You may need to list this in your app's store privacy details. Events without a Firebase id are not sent to Google Analytics.
 
 If the SDK cannot find the id, pass it on every launch:
 
@@ -254,7 +254,7 @@ await Setgreet.setIntegrationIdentifier(
 );
 ```
 
-Pass `null` to clear it. `resetUser()` clears it too.
+Pass `null` to clear an id. `resetUser()` clears the PostHog id and keeps the Firebase id, which belongs to the install.
 
 ### Anonymous ID
 
