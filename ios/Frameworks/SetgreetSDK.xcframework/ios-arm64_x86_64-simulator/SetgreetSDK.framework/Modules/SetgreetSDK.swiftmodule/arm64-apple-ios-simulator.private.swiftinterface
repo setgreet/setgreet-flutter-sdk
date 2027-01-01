@@ -86,6 +86,7 @@ extension Foundation.Data {
   public func trackEvent(eventName: Swift.String, properties: [Swift.String : Any]? = nil)
   public func trackScreen(screenName: Swift.String, properties: [Swift.String : Any]? = nil)
   public func resetUser()
+  public func setIntegrationIdentifier(_ identifier: SetgreetSDK.SetgreetIntegrationIdentifier, _ value: Swift.String?)
   public var purchaseProvider: (any SetgreetSDK.SetgreetPurchaseProvider)? {
     get
   }
@@ -1034,6 +1035,7 @@ public enum ComponentEventType : Swift.String, Swift.Codable {
   case flowStarted
   case flowCompleted
   case flowDismissed
+  case exitOfferShown
   case paywallImpression
   case purchaseStarted
   case purchaseCompleted
@@ -1370,6 +1372,19 @@ public enum InteractionType : Swift.String {
   public init?(rawValue: Swift.String)
   public typealias RawValue = Swift.String
   public var rawValue: Swift.String {
+    get
+  }
+}
+public enum SetgreetIntegrationIdentifier : Swift.Hashable, Swift.CaseIterable {
+  case firebaseAppInstanceId
+  case posthogDistinctId
+  public static func == (a: SetgreetSDK.SetgreetIntegrationIdentifier, b: SetgreetSDK.SetgreetIntegrationIdentifier) -> Swift.Bool
+  public typealias AllCases = [SetgreetSDK.SetgreetIntegrationIdentifier]
+  nonisolated public static var allCases: [SetgreetSDK.SetgreetIntegrationIdentifier] {
+    get
+  }
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
     get
   }
 }
