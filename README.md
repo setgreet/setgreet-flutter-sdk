@@ -241,6 +241,21 @@ Clears user identification data and resets user session state for logout scenari
 Setgreet.resetUser();
 ```
 
+### Connected Analytics Tools
+
+When you connect PostHog or Google Analytics (Firebase) to Setgreet in the dashboard, flow events are matched to the same user there. With `posthog_flutter` or `firebase_analytics` in your app there is nothing to add: the Setgreet SDK reads the tool's id itself, only while that integration is turned on. You may need to list this in your app's store privacy details. Events without a Firebase id are not sent to Google Analytics.
+
+If the SDK cannot find the id, pass it on every launch:
+
+```dart
+await Setgreet.setIntegrationIdentifier(
+  SetgreetIntegrationIdentifier.posthogDistinctId,
+  distinctId,
+);
+```
+
+Pass `null` to clear an id. `resetUser()` clears the PostHog id and keeps the Firebase id, which belongs to the install.
+
 ### Anonymous ID
 
 The SDK automatically generates an anonymous ID on initialization, which persists across app launches. When `identifyUser` is called, the anonymous identity is merged with the identified user. A new anonymous ID is generated when `resetUser()` is called.

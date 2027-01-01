@@ -9,6 +9,7 @@ import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler
 import io.flutter.plugin.common.MethodChannel.Result
 import com.setgreet.Setgreet
+import com.setgreet.SetgreetIntegrationIdentifier
 import com.setgreet.listener.DismissReason
 import com.setgreet.listener.ErrorType
 import com.setgreet.listener.SetgreetFlowEvent
@@ -412,6 +413,19 @@ class SetgreetPlugin: FlutterPlugin, MethodCallHandler, EventChannel.StreamHandl
         } catch (e: Exception) {
           result.error("LOCALE_ERROR", e.message ?: "Failed to set the locale", null)
         }
+      }
+      "setIntegrationIdentifier" -> {
+        // Works before initialize; null clears the id.
+        val identifier = when (call.argument<String>("identifier")) {
+          "firebaseAppInstanceId" -> SetgreetIntegrationIdentifier.FIREBASE_APP_INSTANCE_ID
+          "posthogDistinctId" -> SetgreetIntegrationIdentifier.POSTHOG_DISTINCT_ID
+          else -> {
+            result.error("INVALID_ARGUMENT", "Unknown integration identifier", null)
+            return
+          }
+        }
+        Setgreet.setIntegrationIdentifier(identifier, call.argument<String>("id"))
+        result.success(null)
       }
       "trackEvent" -> {
         try {

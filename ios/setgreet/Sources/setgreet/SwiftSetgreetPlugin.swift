@@ -415,6 +415,8 @@ public class SetgreetPlugin: NSObject, FlutterPlugin, FlutterStreamHandler {
       handleResetUser(call, result: result)
     case "setLocale":
       handleSetLocale(call, result: result)
+    case "setIntegrationIdentifier":
+      handleSetIntegrationIdentifier(call, result: result)
     case "trackEvent":
       handleTrackEvent(call, result: result)
     case "trackScreen":
@@ -526,6 +528,21 @@ public class SetgreetPlugin: NSObject, FlutterPlugin, FlutterStreamHandler {
   private func handleSetLocale(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
     let args = call.arguments as? [String: Any]
     Setgreet.shared.setLocale(args?["locale"] as? String)
+    result(nil)
+  }
+
+  /// Works before initialize; null clears the id.
+  private func handleSetIntegrationIdentifier(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+    let args = call.arguments as? [String: Any]
+    let identifier: SetgreetIntegrationIdentifier
+    switch args?["identifier"] as? String {
+    case "firebaseAppInstanceId": identifier = .firebaseAppInstanceId
+    case "posthogDistinctId": identifier = .posthogDistinctId
+    default:
+      result(FlutterError(code: "INVALID_ARGUMENT", message: "Unknown integration identifier", details: nil))
+      return
+    }
+    Setgreet.shared.setIntegrationIdentifier(identifier, args?["id"] as? String)
     result(nil)
   }
 

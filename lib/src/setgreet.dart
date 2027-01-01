@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'config.dart';
 import 'exceptions.dart';
 import 'flow_events.dart';
+import 'integration_identifier.dart';
 import 'flow_callbacks.dart';
 import 'purchase_bridge.dart';
 import 'purchases.dart';
@@ -187,6 +188,37 @@ class Setgreet {
     } on PlatformException catch (e) {
       throw SetgreetException(
         e.message ?? 'Failed to set the locale',
+        code: e.code,
+      );
+    }
+  }
+
+  /// Sets the id another analytics tool gave this device or person, so the
+  /// integration of that tool in the Setgreet dashboard can match flow events
+  /// to it. The id is sent only while that integration is on for your app.
+  ///
+  /// Only needed when Setgreet cannot read the id itself: it does so when the
+  /// app uses the native Firebase or PostHog SDK, which `firebase_analytics`
+  /// and `posthog_flutter` do. The id set here wins over the one read.
+  ///
+  /// Kept in memory only, so set it at each launch, and again when the id
+  /// changes. [resetUser] clears the PostHog id; the Firebase id belongs to
+  /// the app installation and stays. `null` clears either. It can be called
+  /// before [initialize].
+  ///
+  /// Throws [SetgreetException] if the native SDK rejects the call.
+  static Future<void> setIntegrationIdentifier(
+    SetgreetIntegrationIdentifier identifier,
+    String? id,
+  ) async {
+    try {
+      await _channel.invokeMethod('setIntegrationIdentifier', {
+        'identifier': identifier.name,
+        'id': id,
+      });
+    } on PlatformException catch (e) {
+      throw SetgreetException(
+        e.message ?? 'Failed to set the integration identifier',
         code: e.code,
       );
     }
